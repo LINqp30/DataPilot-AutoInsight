@@ -1,11 +1,38 @@
+# Python cache
 __pycache__/
 .pytest_cache/
 *.py[cod]
 *.pyo
 *.pyd
+*$py.class
+
+# Environments and secrets
 .env
+.envrc
 .venv/
 venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Test and coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.hypothesis/
+cover/
+
+# DataPilot runtime outputs
 outputs/charts/*
 outputs/reports/*
 !outputs/charts/.gitkeep
@@ -14,3 +41,11 @@ logs/*
 !logs/.gitkeep
 memory.db
 chroma_store/
+tmp/
+
+# Local IDE/runtime files
+.ropeproject
+.spyderproject
+.spyproject
+.ruff_cache/
+tempCodeRunnerFile.py
